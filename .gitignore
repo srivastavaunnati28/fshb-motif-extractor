@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (keep repo lightweight — don't commit large PDB/FASTA files by default)
+*.pdb
+*.fasta
+*.fa
